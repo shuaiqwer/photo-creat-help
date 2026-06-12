@@ -1,0 +1,45 @@
+# ====================
+# Environment
+# ====================
+.env
+.env.local
+
+# ====================
+# Python
+# ====================
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+backend/.venv/
+backend/storage/
+
+# ====================
+# Node.js / Frontend
+# ====================
+node_modules/
+.next/
+*.tsbuildinfo
+
+# ====================
+# Build outputs
+# ====================
+dist/
+build/
+
+# ====================
+# Runtime data (uploads/outputs are generated at runtime)
+# ====================
+storage/
+
+# ====================
+# IDE / Editor
+# ====================
+.vscode/
+.idea/
+
+# ====================
+# OS files
+# ====================
+.DS_Store
+Thumbs.db

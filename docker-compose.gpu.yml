@@ -1,0 +1,11 @@
+services:
+  worker:
+    environment:
+      REAL_ESRGAN_CMD: realesrgan-ncnn-vulkan
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: all
+              capabilities: [gpu]
